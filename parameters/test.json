@@ -1,0 +1,14 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+      "baseName": { "value": "solin" },
+      "environment": { "value": "test" },
+      "location": { "value": "westeurope" },
+      "owner": { "value": "solin.goran.yusuf.rasid@IThogskolan.onmicrosoft.com" },
+      "costCenter": { "value": "training" },
+      "storageSku": { "value": "Standard_LRS" },
+      "appServicePlanSku": { "value": "B1" }
+    }
+  }
+  
